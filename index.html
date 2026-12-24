@@ -65,6 +65,7 @@ h1{font-size:clamp(50px,7.6vw,108px);line-height:.92}
 .hint{text-align:center;font-size:14px;font-weight:600;margin-top:12px}
 .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;font-size:18px;flex:none}
 .av.t{background:var(--tracey) 30% 60%/125%}
+.av img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 
 .chat{position:absolute;inset:0;display:flex;flex-direction:column}
 .top{background:var(--deep);color:#fff;padding:46px 10px 11px;display:flex;align-items:center;gap:9px}
@@ -293,7 +294,21 @@ const track = (name, props={}) => { try{ window.plausible?.(name,{props}); windo
 const KEY="tracey-done"; let done=[]; try{ done=JSON.parse(localStorage.getItem(KEY))||[] }catch{}
 let run=0, last="", hurry=null;
 
-const avatar = n => { const a=make("av"+(n===T?" t":""), n===T?"":n[0], "span"); if(n!==T) a.style.background=CAST[n].c; return a };
+const AVATARS = {Nan:"avatars/nan.jpg", Dave:"avatars/dave.jpg", Brenda:"avatars/brenda.jpg", Mum:"avatars/mum.jpg", Keith:"avatars/keith.jpg"};
+const avatar = n => {
+  const a=make("av"+(n===T?" t":""), n===T?"":n[0], "span");
+  if(n!==T){
+    a.style.backgroundColor=CAST[n].c;
+    if(AVATARS[n]){
+      const img=new Image();
+      img.alt="";
+      img.decoding="async";
+      img.onload=()=>a.replaceChildren(img);
+      img.src=AVATARS[n];
+    }
+  }
+  return a;
+};
 
 function lock(){
   run++; hurry=null; $("chat").hidden=true; $("lock").hidden=false; $("time").textContent="18:42";
