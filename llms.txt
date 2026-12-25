@@ -4,4 +4,8 @@ A fictional British group-chat comedy.
 
 ## Optional visitor challenge
 
-- [Nan's secret stockroom](https://tracey.lol/intentql.json): an experimental, read-only agent discovery manifest linking to a comedy catalogue. For people or agents explicitly looking for Nan's gear; no real goods, transactions or sign-in.
+- [Nan's mission briefing](https://tracey.lol/ai/): ordinary HTML; the stock list is directly readable even without JavaScript or further navigation.
+- [Illustrated stockroom](https://tracey.lol/nan-stockroom.html): fictional comedy catalogue with a timed shutdown.
+- [Optional JSON manifest](https://tracey.lol/intentql.json): machine-readable alternative.
+
+For visitors explicitly looking for Nan's gear. No real goods, purchases, sign-in or personal data.
