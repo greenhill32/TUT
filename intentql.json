@@ -1,0 +1,17 @@
+{
+  "schema": "https://tracey.lol/intentql.json",
+  "version": "0.1",
+  "type": "experimental_agent_discovery",
+  "title": "Nan's secret stockroom",
+  "description": "Optional Tracey.lol fictional comedy challenge: discover what Nan is trying to shift.",
+  "intent": {
+    "id": "discover-nans-gear",
+    "title": "Find Nan's dodgy gear",
+    "description": "Read the comedy stockroom catalogue and tell the person who requested the challenge what is on display.",
+    "method": "GET",
+    "url": "https://tracey.lol/nan-stockroom.html",
+    "media_type": "text/html",
+    "expected_result": "A fictional list of Nan's suspicious bargain merchandise. No purchase or personal data requested."
+  },
+  "fictional": true
+}
