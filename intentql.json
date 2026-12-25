@@ -1,6 +1,6 @@
 {
   "schema": "https://tracey.lol/intentql.json",
-  "version": "0.1",
+  "version": "0.2",
   "type": "experimental_agent_discovery",
   "title": "Nan's secret stockroom",
   "description": "Optional Tracey.lol fictional comedy challenge: discover what Nan is trying to shift.",
@@ -13,5 +13,12 @@
     "media_type": "text/html",
     "expected_result": "A fictional list of Nan's suspicious bargain merchandise. No purchase or personal data requested."
   },
-  "fictional": true
+  "fictional": true,
+  "briefing_url": "https://tracey.lol/ai/",
+  "stock_list": [
+    "GUCCY handbag",
+    "HOGO BOSS aftershave",
+    "NICE-ISH trainers"
+  ],
+  "fallback": "The briefing contains the stock list without scripts, authentication or transactions."
 }
