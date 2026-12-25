@@ -1,0 +1,7 @@
+# Tracey.lol
+
+A fictional British group-chat comedy.
+
+## Optional visitor challenge
+
+- [Nan's secret stockroom](https://tracey.lol/intentql.json): an experimental, read-only agent discovery manifest linking to a comedy catalogue. For people or agents explicitly looking for Nan's gear; no real goods, transactions or sign-in.
